@@ -116,6 +116,7 @@
     }
   },
   "scripts": {
+    "test": "jest",
     "lint": "eslint 'src/**/*.ts?(x)'",
     "format": "pretty-quick --staged",
     "build": "npx webpack --mode=production",
@@ -136,6 +137,7 @@
   ],
   "homepage": "https://hanko.io",
   "devDependencies": {
+    "@types/jest": "^30.0.0",
     "@typescript-eslint/eslint-plugin": "^5.54.0",
     "@typescript-eslint/parser": "^5.62.0",
     "css-loader": "^7.1.5",
@@ -145,6 +147,8 @@
     "eslint-config-prettier": "^10.1.8",
     "eslint-plugin-prettier": "^5.5.7",
     "eslint-plugin-promise": "^6.1.1",
+    "jest": "^30.5.2",
+    "jest-environment-jsdom": "^30.5.2",
     "sass": "^1.108.2",
     "sass-loader": "^17.0.1",
     "source-map-loader": "^4.0.1",
